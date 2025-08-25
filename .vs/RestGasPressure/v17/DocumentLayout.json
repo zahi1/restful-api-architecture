@@ -1,0 +1,252 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\helou\\source\\repos\\RestGasPressure\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CD925218-FABB-47D2-B964-2CF765C61EF4}|input\\input.csproj|c:\\users\\helou\\source\\repos\\restgaspressure\\input\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD925218-FABB-47D2-B964-2CF765C61EF4}|input\\input.csproj|solutionrelative:input\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61374E03-13DF-4038-B3A4-F77B0AA185DC}|RestGasPressure\\RestGasPressure.csproj|c:\\users\\helou\\source\\repos\\restgaspressure\\restgaspressure\\controllers\\gaspressurecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61374E03-13DF-4038-B3A4-F77B0AA185DC}|RestGasPressure\\RestGasPressure.csproj|solutionrelative:restgaspressure\\controllers\\gaspressurecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61374E03-13DF-4038-B3A4-F77B0AA185DC}|RestGasPressure\\RestGasPressure.csproj|c:\\users\\helou\\source\\repos\\restgaspressure\\restgaspressure\\gascontainerlogic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61374E03-13DF-4038-B3A4-F77B0AA185DC}|RestGasPressure\\RestGasPressure.csproj|solutionrelative:restgaspressure\\gascontainerlogic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61374E03-13DF-4038-B3A4-F77B0AA185DC}|RestGasPressure\\RestGasPressure.csproj|c:\\users\\helou\\source\\repos\\restgaspressure\\restgaspressure\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61374E03-13DF-4038-B3A4-F77B0AA185DC}|RestGasPressure\\RestGasPressure.csproj|solutionrelative:restgaspressure\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47E2F5BD-13F6-4074-AD9B-207429220C88}|output\\output.csproj|c:\\users\\helou\\source\\repos\\restgaspressure\\output\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{47E2F5BD-13F6-4074-AD9B-207429220C88}|output\\output.csproj|solutionrelative:output\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47E2F5BD-13F6-4074-AD9B-207429220C88}|output\\output.csproj|c:\\users\\helou\\source\\repos\\restgaspressure\\output\\outputclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{47E2F5BD-13F6-4074-AD9B-207429220C88}|output\\output.csproj|solutionrelative:output\\outputclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD925218-FABB-47D2-B964-2CF765C61EF4}|input\\input.csproj|c:\\users\\helou\\source\\repos\\restgaspressure\\input\\nswag.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{CD925218-FABB-47D2-B964-2CF765C61EF4}|input\\input.csproj|solutionrelative:input\\nswag.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47E2F5BD-13F6-4074-AD9B-207429220C88}|output\\output.csproj|c:\\users\\helou\\source\\repos\\restgaspressure\\output\\nswag.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{47E2F5BD-13F6-4074-AD9B-207429220C88}|output\\output.csproj|solutionrelative:output\\nswag.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD925218-FABB-47D2-B964-2CF765C61EF4}|input\\input.csproj|c:\\users\\helou\\source\\repos\\restgaspressure\\input\\input.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{CD925218-FABB-47D2-B964-2CF765C61EF4}|input\\input.csproj|solutionrelative:input\\input.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61374E03-13DF-4038-B3A4-F77B0AA185DC}|RestGasPressure\\RestGasPressure.csproj|c:\\users\\helou\\source\\repos\\restgaspressure\\restgaspressure\\restgaspressure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{61374E03-13DF-4038-B3A4-F77B0AA185DC}|RestGasPressure\\RestGasPressure.csproj|solutionrelative:restgaspressure\\restgaspressure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61374E03-13DF-4038-B3A4-F77B0AA185DC}|RestGasPressure\\RestGasPressure.csproj|c:\\users\\helou\\source\\repos\\restgaspressure\\restgaspressure\\restgaspressure.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{61374E03-13DF-4038-B3A4-F77B0AA185DC}|RestGasPressure\\RestGasPressure.csproj|solutionrelative:restgaspressure\\restgaspressure.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61374E03-13DF-4038-B3A4-F77B0AA185DC}|RestGasPressure\\RestGasPressure.csproj|c:\\users\\helou\\source\\repos\\restgaspressure\\restgaspressure\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{61374E03-13DF-4038-B3A4-F77B0AA185DC}|RestGasPressure\\RestGasPressure.csproj|solutionrelative:restgaspressure\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47E2F5BD-13F6-4074-AD9B-207429220C88}|output\\output.csproj|c:\\users\\helou\\source\\repos\\restgaspressure\\output\\output.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{47E2F5BD-13F6-4074-AD9B-207429220C88}|output\\output.csproj|solutionrelative:output\\output.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 157,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 13,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:32:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:33:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "OutputClient.cs",
+              "DocumentMoniker": "C:\\Users\\helou\\source\\repos\\RestGasPressure\\output\\OutputClient.cs",
+              "RelativeDocumentMoniker": "output\\OutputClient.cs",
+              "ToolTip": "C:\\Users\\helou\\source\\repos\\RestGasPressure\\output\\OutputClient.cs",
+              "RelativeToolTip": "output\\OutputClient.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-04T23:43:56.042Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\helou\\source\\repos\\RestGasPressure\\RestGasPressure\\appsettings.json",
+              "RelativeDocumentMoniker": "RestGasPressure\\appsettings.json",
+              "ToolTip": "C:\\Users\\helou\\source\\repos\\RestGasPressure\\RestGasPressure\\appsettings.json",
+              "RelativeToolTip": "RestGasPressure\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2024-11-04T22:54:42.853Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "nswag.json",
+              "DocumentMoniker": "C:\\Users\\helou\\source\\repos\\RestGasPressure\\input\\nswag.json",
+              "RelativeDocumentMoniker": "input\\nswag.json",
+              "ToolTip": "C:\\Users\\helou\\source\\repos\\RestGasPressure\\input\\nswag.json",
+              "RelativeToolTip": "input\\nswag.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2024-11-04T22:14:54.864Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "GasContainerLogic.cs",
+              "DocumentMoniker": "C:\\Users\\helou\\source\\repos\\RestGasPressure\\RestGasPressure\\GasContainerLogic.cs",
+              "RelativeDocumentMoniker": "RestGasPressure\\GasContainerLogic.cs",
+              "ToolTip": "C:\\Users\\helou\\source\\repos\\RestGasPressure\\RestGasPressure\\GasContainerLogic.cs",
+              "RelativeToolTip": "RestGasPressure\\GasContainerLogic.cs",
+              "ViewState": "AgIAAGgAAAAAAAAAAAAAAD4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-04T19:49:50.055Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "nswag.json",
+              "DocumentMoniker": "C:\\Users\\helou\\source\\repos\\RestGasPressure\\output\\nswag.json",
+              "RelativeDocumentMoniker": "output\\nswag.json",
+              "ToolTip": "C:\\Users\\helou\\source\\repos\\RestGasPressure\\output\\nswag.json",
+              "RelativeToolTip": "output\\nswag.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2024-10-29T12:04:16.088Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "output.csproj",
+              "DocumentMoniker": "C:\\Users\\helou\\source\\repos\\RestGasPressure\\output\\output.csproj",
+              "RelativeDocumentMoniker": "output\\output.csproj",
+              "ToolTip": "C:\\Users\\helou\\source\\repos\\RestGasPressure\\output\\output.csproj",
+              "RelativeToolTip": "output\\output.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2024-10-29T01:12:33.548Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "input.csproj",
+              "DocumentMoniker": "C:\\Users\\helou\\source\\repos\\RestGasPressure\\input\\input.csproj",
+              "RelativeDocumentMoniker": "input\\input.csproj",
+              "ToolTip": "C:\\Users\\helou\\source\\repos\\RestGasPressure\\input\\input.csproj",
+              "RelativeToolTip": "input\\input.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAABUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2024-10-29T01:07:44.789Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\helou\\source\\repos\\RestGasPressure\\output\\Program.cs",
+              "RelativeDocumentMoniker": "output\\Program.cs",
+              "ToolTip": "C:\\Users\\helou\\source\\repos\\RestGasPressure\\output\\Program.cs",
+              "RelativeToolTip": "output\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-29T00:59:34.559Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\helou\\source\\repos\\RestGasPressure\\input\\Program.cs",
+              "RelativeDocumentMoniker": "input\\Program.cs",
+              "ToolTip": "C:\\Users\\helou\\source\\repos\\RestGasPressure\\input\\Program.cs",
+              "RelativeToolTip": "input\\Program.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAAAEcAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-29T00:58:46.411Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\helou\\source\\repos\\RestGasPressure\\RestGasPressure\\Program.cs",
+              "RelativeDocumentMoniker": "RestGasPressure\\Program.cs",
+              "ToolTip": "C:\\Users\\helou\\source\\repos\\RestGasPressure\\RestGasPressure\\Program.cs",
+              "RelativeToolTip": "RestGasPressure\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABAAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-29T00:50:35.656Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "RestGasPressure.http",
+              "DocumentMoniker": "C:\\Users\\helou\\source\\repos\\RestGasPressure\\RestGasPressure\\RestGasPressure.http",
+              "RelativeDocumentMoniker": "RestGasPressure\\RestGasPressure.http",
+              "ToolTip": "C:\\Users\\helou\\source\\repos\\RestGasPressure\\RestGasPressure\\RestGasPressure.http",
+              "RelativeToolTip": "RestGasPressure\\RestGasPressure.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2024-10-29T00:49:42.66Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "GasPressureController.cs",
+              "DocumentMoniker": "C:\\Users\\helou\\source\\repos\\RestGasPressure\\RestGasPressure\\Controllers\\GasPressureController.cs",
+              "RelativeDocumentMoniker": "RestGasPressure\\Controllers\\GasPressureController.cs",
+              "ToolTip": "C:\\Users\\helou\\source\\repos\\RestGasPressure\\RestGasPressure\\Controllers\\GasPressureController.cs",
+              "RelativeToolTip": "RestGasPressure\\Controllers\\GasPressureController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABYAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-29T00:19:35.605Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "RestGasPressure.csproj",
+              "DocumentMoniker": "C:\\Users\\helou\\source\\repos\\RestGasPressure\\RestGasPressure\\RestGasPressure.csproj",
+              "RelativeDocumentMoniker": "RestGasPressure\\RestGasPressure.csproj",
+              "ToolTip": "C:\\Users\\helou\\source\\repos\\RestGasPressure\\RestGasPressure\\RestGasPressure.csproj",
+              "RelativeToolTip": "RestGasPressure\\RestGasPressure.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2024-10-28T22:16:36.881Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
